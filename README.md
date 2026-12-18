@@ -1,32 +1,31 @@
 # 足球篮球观赛入口备忘录
 
-做后端的，看球是日常解压。这份备忘录记录了长期在用的直播/集锦入口，每两周核对一次。表格里的顺序就是实际使用频率。
+做后端的，看球是日常解压。这份备忘录记录了长期在用的直播/集锦入口，每两周核对一次。数据都是最近两周手动核对的。
 
 ## 常用入口清单
 
 | 入口 | 使用备注 |
 |---|---|
-| [新浪直播体育](http://xlsyty.cn/) | 凌晨档线路比较稳 |
+| [博球帝](http://boqiudi.cn/) | 凌晨档线路比较稳 |
 | [51直播](http://51zhiboa.cn/) | 数据面板直观 |
 | [快来体育直播](http://kuailaitiyuzhibo.cn/) | 世界杯专题全 |
-| [一代直播](http://yidaizhiboa.cn/) | 文字直播刷新及时 |
-| [美西百度体育](http://meixibaidutiyu.cn/) | 中超国足场次全 |
+| [新浪直播体育](http://xlsyty.cn/) | 文字直播刷新及时 |
+| [泉州新英体育](http://qzxyty.cn/) | 中超国足场次全 |
 | [广东南方体育](http://gdnfty.cn/) | 加载速度快 |
 | [闪猫体育](http://shanmaotiyua.cn/) | 解说版本全 |
-| [新浪体育](http://xinlangtiyu.cn/) | 比分页清爽 |
-| [搜虎体育](http://souhutiyu.cn/) | 回放按日期归档 |
+| [立兵五星体育](http://libingwuxingtiyu.cn/) | 比分页清爽 |
+| [55直播](http://55zhiboa.cn/) | 回放按日期归档 |
 | [蜂驰直播](http://fengchizhiboa.cn/) | NBA 分区全 |
-| [博球帝](http://boqiudi.cn/) | 加载速度快 |
-| [55直播](http://55zhiboa.cn/) | 解说版本全 |
-| [立兵五星体育](http://libingwuxingtiyu.cn/) | NBA 分区全 |
+| [欧冠魔方直播](http://ogmfzb.cn/) | 加载速度快 |
+| [一代直播](http://yidaizhiboa.cn/) | 解说版本全 |
+| [袋鼠直播](http://daishuzhiboa.cn/) | NBA 分区全 |
 | [手机新浪体育](http://sjxlty.cn/) | 手机端排版舒服 |
-| [袋鼠直播](http://daishuzhiboa.cn/) | 开球提醒好用 |
 
 ## 使用说明
 
 - 按"赛前看赛程、赛中双线路、赛后补集锦"的思路分工，哪个顺手用哪个。
 - 同一场建议常备两个入口，一条卡了立刻切另一条，比反复刷新强。
-- 纯个人记录，不构成任何推荐立场；相关赛事内容版权归权利方。
+- 自用笔记性质，无商业合作；如有失效欢迎 issue 区交流（本仓库已关闭 issue，看看就好）。
 
 ## 更新记录
 
